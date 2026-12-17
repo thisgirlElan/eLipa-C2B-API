@@ -12,7 +12,7 @@ function handleSubmit(mode) {
 
   fields.currency = "NGN";
   fields.reference = Math.random().toString(36).substring(2, 10);
-  fields.vid = "demo";
+  fields.vid = "";
 
   const sortedFields = Object.keys(fields).sort().reduce((obj, key) => {
     obj[key] = fields[key];
@@ -20,7 +20,7 @@ function handleSubmit(mode) {
   }, {});
 
   const dataString = new URLSearchParams(sortedFields).toString();
-  const hashKey = "ipaykey"; // Replace with real key in production
+  const hashKey = ""; // Replace with real key in production
   fields.hash = CryptoJS.HmacSHA256(dataString, hashKey).toString(CryptoJS.enc.Hex);
 
   console.log("datastring:::", dataString);
