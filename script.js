@@ -13,7 +13,7 @@ document
     // Define your fields
     fields.currency = "UGX";
     fields.reference = Math.random().toString(36).substring(7);
-    fields.vid = "demo";
+    fields.vid = "";
 
     // Sort the fields alphabetically by key
     const sortedFields = Object.keys(fields)
@@ -26,7 +26,7 @@ document
     // Convert the sorted fields to a URL-encoded query string
     const dataString = new URLSearchParams(sortedFields).toString();
 
-    const hashKey = 'demo';
+    const hashKey = '';
 
     // Calculate the HMAC hash
     const hash = CryptoJS.HmacSHA256(dataString, hashKey).toString(
