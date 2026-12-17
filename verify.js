@@ -20,7 +20,7 @@ const contentString = `{
   "reference":"CU111921757338129915",
   "status":"SUCCESS",
   "vat":0.26,
-  "vid":"demo"
+  "vid":"vendor_id"
 }`;
 
 const content = JSON.parse(contentString);
