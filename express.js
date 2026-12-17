@@ -4,7 +4,7 @@ const bodyParser = require('body-parser');
 
 const app = express();
 
-const ugandaGateway = 'https://apis.staging.elipa.global/payments/v2/payin/session/create/ug';
+const ugandaGateway = 'https://apis-staging.elipa.global/payments/v2/payin/session/create/ug';
 
 app.use(cors());
 app.use(bodyParser.json()); 
